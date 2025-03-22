@@ -1,3 +1,5 @@
+# ページは編集中です！
+
 # makeBackDropLuaSprite
 ### makeBackDropLuaSprite(tag:String, ?image:String = null, ?x:Float = 0, ?y:Float = 0, ?repeatAxes = 'xy', ?spacingX:Float = 0, ?spacingY:Float = 0)
 
