@@ -24,3 +24,27 @@
 `makeBackDropLuaSprite("starBG", "starBG", 0, 0, "xy", 0, 0)`
 
 `setProperty("starBG.velocity.x", -3) `
+
+# makeLuaAlphabet
+### makeLuaAlphabet(tag:String, ?text:String = '', ?x:Float = 0, ?y:Float = 0, ?bold:Bool = true)
+
+タイトル画面のイントロで使用されるAlphabetのテキスト(スプライト)を作成します。
+
+`tag` - スプライトのタグ。
+
+`text` - 表示されるテキスト。
+
+`x` - スプライトのX座標。
+
+`y` - スプライトのY座標。
+
+`bold` - よく使われてるのはtrueの方です。
+
+### 例
+
+Friday Night Funkin' と表示されるAlphabetを作成、追加。 (テキストではなくスプライトとして扱うように！)
+
+`makeLuaAlphabet("alphabet", "Friday Night Funkin'", 0, 0, true)`
+
+`addLuaSprite("alphabet") `
+
