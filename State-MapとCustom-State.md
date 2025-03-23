@@ -30,6 +30,40 @@ Freeplayを選択したら、Story Menuがロードされてしまいました�
 
 というのも、このState MapはCustom Stateを制御する為に作られたと言っても過言ではないんです。
 
+# State Mapで制御されるState, Class一覧。
+
+> OptionsState
+
+Default - `"options.OptionsState", {}`
+
+> FlashingState
+
+Default - `"states.FlashingState", {}`
+
+> CreditsState
+
+Default - `"states.CreditsState", {}`
+
+> AchievementsMenuState
+
+Default - `"states.AchievementsMenuState", {}`
+
+> FreeplayState
+
+Default - `"states.FreeplayState", {}`
+
+> MainMenuState
+
+Default - `"states.MainMenuState", {}`
+
+> StoryMenuState
+
+Default - `"states.StoryMenuState", {}`
+
+> TitleState
+
+Default - `"states.TitleState", {}`
+
 # Custom Stateってなに？
 
 このエンジンのメインである、Custom Stateですが、
