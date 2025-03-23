@@ -32,6 +32,8 @@ Freeplayを選択したら、Story Menuがロードされてしまいました�
 
 # State Mapで制御されるState, Class一覧。
 
+これらのStateは、[setClassFromStateMap](https://github.com/nes0116/FNF-PsychnessEngine/wiki/Psychness-Lua-Functions#setclassfromstatemap)で移動先のStateを変更することが出来ます。
+
 > OptionsState
 
 Default - `"options.OptionsState", {}`
