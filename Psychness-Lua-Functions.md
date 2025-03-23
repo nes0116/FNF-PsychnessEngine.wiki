@@ -22,7 +22,7 @@
 
 ### 例
 
-1秒間でX座標が-3移動する縦横に無限ループする星のスプライトを作成。
+**1秒間でX座標が-3移動する縦横に無限ループする星のスプライトを作成。**
 
 `makeBackDropLuaSprite("starBG", "starBG", 0, 0, "xy", 0, 0)`
 
@@ -45,7 +45,7 @@
 
 ### 例
 
-Friday Night Funkin' と表示されるAlphabetを作成、追加。 (テキストではなくスプライトとして扱うように！)
+**Friday Night Funkin' と表示されるAlphabetを作成、追加。 (テキストではなくスプライトとして扱うように！)**
 
 `makeLuaAlphabet("alphabet", "Friday Night Funkin'", 0, 0, true)`
 
@@ -54,7 +54,7 @@ Friday Night Funkin' と表示されるAlphabetを作成、追加。 (テキス�
 # setAlphabetAlignment
 ### setAlphabetAlignment(tag:String, alignment:String = 'left')
 
-AlphabetのAlignmentを変更します。
+**AlphabetのAlignmentを変更します。**
 
 `tag` - Alphabetのタグ。
 
@@ -62,7 +62,7 @@ AlphabetのAlignmentを変更します。
 
 ### 例
 
-タグが'alphabet'のAlphabetテキストのAlignmentを'center'に設定する。
+**タグが'alphabet'のAlphabetテキストのAlignmentを'center'に設定する。**
 
 `setAlphabetAlignment("alphabet", "center")`
 
@@ -77,7 +77,7 @@ AlphabetのScaleを設定します。
 
 ### 例
 
-タグが'alphabet'のAlphabetテキストのScaleを0.5に設定する。
+**タグが'alphabet'のAlphabetテキストのScaleを0.5に設定する。**
 
 `setAlphabetScale("alphabet", 0.5)`
 
@@ -92,7 +92,7 @@ Alphabetの文字列を変更します。
 
 ### 例
 
-タグが'alphabet'のAlphabetテキストの文字列を'Boyfriend'に設定する。
+**タグが'alphabet'のAlphabetテキストの文字列を'Boyfriend'に設定する。**
 
 `setAlphabetString("alphabet", "Boyfriend")`
 
@@ -104,7 +104,7 @@ Alphabetの文字列を変更します。
 ![](https://github.com/nes0116/FNF-PsychnessEngine/blob/main/docs/img/package_1.png)
 ![](https://github.com/nes0116/FNF-PsychnessEngine/blob/main/docs/img/package_2.png)
 
-Stateのパッケージ名を確認するには、ソースコードを確認し、移動したいStateの一行目にある`package`を確認してください。
+Stateのパッケージ名を確認するには、**ソースコードを確認し、移動したいStateの一行目にある`package`を確認してください。**
 
 `state` - Stateのクラス名。(パッケージも必要！)
 
@@ -114,6 +114,14 @@ Stateのパッケージ名を確認するには、ソースコードを確認し
 
 ### 例
 
-MainMenuStateに移動する。
+**MainMenuStateに移動する。**
 
 `switchState("states.MainMenuState")`
+
+**`shouldReset`をtureに設定し、ChartingStateに移動する。**
+
+↓ [ChartingState](https://github.com/nes0116/FNF-PsychnessEngine/blob/main/source/states/editors/ChartingState.hx)の203行目
+
+![image](https://github.com/user-attachments/assets/8a808a3b-afa8-4e48-be78-7e9c0aa05ae8)
+
+`switchState("states.editors.ChartingState", {true})`
