@@ -141,6 +141,8 @@ StateMapに登録されているClassを変更します。
 
 **StateMapの'FreeplayState'の領域のClassを名前がAmongFreeplayStateのCustomStateに変更する。**
 
+![among_freeplay](https://github.com/user-attachments/assets/536bace3-7161-4ff7-95f8-b2c883e32f5b)
+
 `setClassFromStateMap("FreeplayState", "psychlua.CustomState", {"AmongFreeplayState"})`
 
 これにより、FreeplayStateをロードする時に、名前がAmongFreeplayStateのCustomStateをロードするようになります。
@@ -149,4 +151,4 @@ CustomStateでなくても、上のコードの`"psychlua.CustomState"`の部分
 
 ![story_menu](https://github.com/user-attachments/assets/b8a732f9-14ee-40cc-ab07-5dba7b918230)
 
-[このスクリプト](https://pastebin.com/raw/1bQK6zHK)をscripts/states/MainMenuStateに入れる事で、その状況を再現することができます。
+[このスクリプト](https://pastebin.com/raw/1bQK6zHK)をscripts/states/MainMenuStateに入れる事で、この状況を再現することができます。
