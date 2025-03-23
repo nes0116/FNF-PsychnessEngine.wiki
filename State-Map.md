@@ -48,7 +48,7 @@ Freeplayを選択したら、Story Menuがロードされてしまいました�
     setClassFromStateMap("FreeplayState", "psychlua.CustomState", {"CustomFreeplayState"})
 end`
 
-このコードを貼り付けて、MainMenuでFreeplayを選択してみましょう！**(再読み込みを忘れずに！)**
+作成したスクリプトにこのコードを貼り付けて、MainMenuでFreeplayを選択してみましょう！**(再読み込みを忘れずに！)**
 
 ![Screenshot-2025-03-23 113151](https://github.com/user-attachments/assets/0ae7dea7-dc30-4e3d-baf1-2de5f9f98fa7)
 
