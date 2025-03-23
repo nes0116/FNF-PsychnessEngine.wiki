@@ -188,10 +188,39 @@ Custom Stateについて詳しく知るには、[これ](https://github.com/nes0
 
 ### 例
 
-> CustomMainMenuをロードする。
+> `CustomMainMenu`をロードする。
 
 `openCustomState("CustomMainMenu")`
 
 # setStaticVariable
 ### setStaticVariable(name:String, variable:Dynamic)
-Static variable
+
+Luaで使用できるStatic Variableを設定します。
+
+Static variableの初期値を設定するには、設定する値に`getStaticVariables("Static variableの名前", 初期値)`を使用してください。
+
+`name` - Static Variableの名前。
+
+`variable` - 設定する値。
+
+### 例
+
+> `CustomMainMenu`の`curitem`を1に設定する。
+> **他のStatic Variableと混同しないように、前にCustom State名を入れるなどの対策を取ることをおすすめします！**
+
+`setStaticVariable("CustomMainMenu_curitem", 1)`
+
+> `CustomMainMenu`の`curitem`の初期値を設定する。(1の場合)
+
+> **初期値が既に設定されている場合、この処理は無視されます！**
+
+`setStaticVariable("CustomMainMenu_curitem", getStaticVariables("CustomMainMenu_curitem", 1))`
+
+# getStaticVariable
+### getStaticVariable(name:String, ?defaultValue:Dynamic)
+
+Luaで使用できるStatic Variableを取得します。
+
+`name` - Static Variableの名前。
+
+`defaultValue` - Static Variableの初期値。(setStaticVariableを併用しましょう。)
