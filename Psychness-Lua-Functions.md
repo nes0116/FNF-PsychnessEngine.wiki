@@ -169,3 +169,8 @@ StateMapに登録されているClassを取得します。
 > StateMapの'StoryMenuState'の領域のClass名を取得する。
 
 getClassFromStateMap("StoryMenuState")
+
+# resetStateMap
+### resetStateMap()
+
+StateMapをデフォルトにリセットします。
