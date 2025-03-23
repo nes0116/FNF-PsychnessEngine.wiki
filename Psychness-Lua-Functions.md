@@ -174,3 +174,24 @@ getClassFromStateMap("StoryMenuState")
 ### resetStateMap()
 
 StateMapをデフォルトにリセットします。
+
+# openCustomState
+### openCustomState(name:String, ?skipTransition:Bool = false)
+
+Custom Stateをロードします。
+
+Custom Stateについて詳しく知るには、[これ](https://github.com/nes0116/FNF-PsychnessEngine/wiki/State-Map%E3%81%A8Custom-State#custom-state%E3%81%A3%E3%81%A6%E3%81%AA%E3%81%AB)を読んでください。
+
+`name` - ロードするCustom Stateの名前。
+
+`skipTransition` - Transitionをスキップするかどうか。
+
+### 例
+
+> CustomMainMenuをロードする。
+
+`openCustomState("CustomMainMenu")`
+
+# setStaticVariable
+### setStaticVariable(name:String, variable:Dynamic)
+Static variable
