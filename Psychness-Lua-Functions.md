@@ -95,3 +95,24 @@ Alphabetの文字列を変更します。
 タグが'alphabet'のAlphabetテキストの文字列を'Boyfriend'に設定する。
 
 `setAlphabetString("alphabet", "Boyfriend")`
+
+# switchState
+### switchState(?state:String = null, ?variables:Array<Dynamic>, ?skipTransition:Bool = false)
+
+現在のStateを変更します。
+
+![](docs/img/package_1.png)
+
+Stateのパッケージ名を確認するには、ソースコードを確認し、移動したいStateの一行目にある`package`を確認してください。
+
+`state` - Stateのクラス名。(パッケージも必要！)
+
+`variables` - Stateを生成する際に使用するVariables。
+
+`skipTransition` - Transitionをスキップするかどうか。
+
+### 例
+
+MainMenuStateに移動する。
+
+`switchState("states.MainMenuState")`
