@@ -14,7 +14,7 @@
 
 `y` - スプライトのY座標。
 
-`repeatAxes` - ループする方向。
+`repeatAxes` - ループする方向。 ('x', 'y', 'xy')
 
 `spacingX` - ループ間隔のX座標。
 
@@ -33,7 +33,7 @@
 
 タイトル画面のイントロで使用されるAlphabetのテキスト(スプライト)を作成します。
 
-`tag` - スプライトのタグ。
+`tag` - Alphabetのタグ。
 
 `text` - 表示されるテキスト。
 
@@ -51,3 +51,27 @@ Friday Night Funkin' と表示されるAlphabetを作成、追加。 (テキス�
 
 `addLuaSprite("alphabet") `
 
+# setAlphabetAlignment
+### setAlphabetAlignment(tag:String, alignment:String = 'left')
+
+AlphabetのAlignmentを変更します。
+
+`tag` - Alphabetのタグ。
+
+`alignment` - Alignment ('left', 'center', 'right')
+
+### 例
+
+タグが'alphabet'のAlphabetテキストのAlignmentを'center'に設定する。
+
+`setAlphabetAlignment("alphabet", "center")`
+
+# setAlphabetScale
+
+### setAlphabetScale(tag:String, scale:Float)
+
+AlphabetのScaleを設定します。
+
+`tag` - Alphabetのタグ。
+
+`scale` - AlphabetのScale。(1がデフォルト)
