@@ -54,7 +54,7 @@ end`
 
 このような画面が出てくれば成功！
 
-この画面は、｢`CustomFreeplayState`の中にLua Scriptが1つもないよ！｣という警告画面です。
+この画面は、**｢`CustomFreeplayState`の中にLua Scriptが1つもないよ！｣という警告画面**です。
 
 では、このCustom StateでScriptをロードしてみましょう。
 
