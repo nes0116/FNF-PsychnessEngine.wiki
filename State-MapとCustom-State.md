@@ -1,35 +1,3 @@
-# State Mapってなに？
-
-![image](https://github.com/user-attachments/assets/dec98e1c-d568-4c71-aa8f-58b08d9ef487)
-
-State Mapとは、様々なStateに移動する時に使用されるMapです。
-
-どういうことかと言うと、**このエンジンでは、特定のStateへ移動する時にこのState Mapを参照するようになってます。**
-
-![image](https://github.com/user-attachments/assets/09d87f1a-2c23-4603-b521-44f6c54a0bc0)
-
-例として、これはMain Menuのコード。
-Freeplayを選択した際にState Mapの`"FreeplayState"`領域に登録されているClassを参照し、ロードするという処理です。
-
-**そして、新しく追加されたLua Functionである[setClassFromStateMap](https://github.com/nes0116/FNF-PsychnessEngine/wiki/Psychness-Lua-Functions#setclassfromstatemap)を使用して、StateMapの好きな領域を、好きなClassに割り当てることが出来ます。**
-
-`setClassFromStateMap("FreeplayState", "states.StoryMenuState", {})`
-
-このコードはその[setClassFromStateMap](https://github.com/nes0116/FNF-PsychnessEngine/wiki/Psychness-Lua-Functions#setclassfromstatemap)を使用し、
-StateMapの`"FreeplayState"`領域を`"states.StoryMenuState"`に割り当てるというコード。
-
-このコードを実行するとどうなるかというと、
-
-![story_menu](https://github.com/user-attachments/assets/7ecd42e4-200c-464a-af1a-344f45ed0be6)
-
-な、なんと、これは...。
-
-Freeplayを選択したら、Story Menuがロードされてしまいました。
-
-このように、Freeplay Menuをロードする代わりにStory Menuをロードするようになります。(需要は...？)
-
-というのも、このState MapはCustom Stateを制御する為に作られたと言っても過言ではないんです。
-
 # State Mapで制御されるState, Class一覧。
 
 これらのStateは、[setClassFromStateMap](https://github.com/nes0116/FNF-PsychnessEngine/wiki/Psychness-Lua-Functions#setclassfromstatemap)で移動先のStateを変更することが出来ます。
@@ -65,6 +33,38 @@ Default - `"states.StoryMenuState", {}`
 > TitleState
 
 Default - `"states.TitleState", {}`
+
+# State Mapってなに？
+
+![image](https://github.com/user-attachments/assets/dec98e1c-d568-4c71-aa8f-58b08d9ef487)
+
+State Mapとは、様々なStateに移動する時に使用されるMapです。
+
+どういうことかと言うと、**このエンジンでは、特定のStateへ移動する時にこのState Mapを参照するようになってます。**
+
+![image](https://github.com/user-attachments/assets/09d87f1a-2c23-4603-b521-44f6c54a0bc0)
+
+例として、これはMain Menuのコード。
+Freeplayを選択した際にState Mapの`"FreeplayState"`領域に登録されているClassを参照し、ロードするという処理です。
+
+**そして、新しく追加されたLua Functionである[setClassFromStateMap](https://github.com/nes0116/FNF-PsychnessEngine/wiki/Psychness-Lua-Functions#setclassfromstatemap)を使用して、StateMapの好きな領域を、好きなClassに割り当てることが出来ます。**
+
+`setClassFromStateMap("FreeplayState", "states.StoryMenuState", {})`
+
+このコードはその[setClassFromStateMap](https://github.com/nes0116/FNF-PsychnessEngine/wiki/Psychness-Lua-Functions#setclassfromstatemap)を使用し、
+StateMapの`"FreeplayState"`領域を`"states.StoryMenuState"`に割り当てるというコード。
+
+このコードを実行するとどうなるかというと、
+
+![story_menu](https://github.com/user-attachments/assets/7ecd42e4-200c-464a-af1a-344f45ed0be6)
+
+な、なんと、これは...。
+
+Freeplayを選択したら、Story Menuがロードされてしまいました。
+
+このように、Freeplay Menuをロードする代わりにStory Menuをロードするようになります。(需要は...？)
+
+というのも、このState MapはCustom Stateを制御する為に作られたと言っても過言ではないんです。
 
 # Custom Stateってなに？
 
