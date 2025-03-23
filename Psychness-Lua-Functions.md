@@ -67,7 +67,6 @@ AlphabetのAlignmentを変更します。
 `setAlphabetAlignment("alphabet", "center")`
 
 # setAlphabetScale
-
 ### setAlphabetScale(tag:String, scale:Float)
 
 AlphabetのScaleを設定します。
@@ -75,3 +74,24 @@ AlphabetのScaleを設定します。
 `tag` - Alphabetのタグ。
 
 `scale` - AlphabetのScale。(1がデフォルト)
+
+### 例
+
+タグが'alphabet'のAlphabetテキストのScaleを0.5に設定する。
+
+`setAlphabetScale("alphabet", 0.5)`
+
+# setAlphabetString
+### setAlphabetString(tag:String, text:String)
+
+Alphabetの文字列を変更します。
+
+`tag` - Alphabetのタグ。
+
+`text` - Alphabetの文字列。
+
+### 例
+
+タグが'alphabet'のAlphabetテキストの文字列を'Boyfriend'に設定する。
+
+`setAlphabetString("alphabet", "Boyfriend")`
