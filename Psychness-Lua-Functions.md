@@ -22,7 +22,7 @@
 
 ### 例
 
-**1秒間でX座標が-3移動する縦横に無限ループする星のスプライトを作成。**
+> **1秒間でX座標が-3移動する縦横に無限ループする星のスプライトを作成。**
 
 `makeBackDropLuaSprite("starBG", "starBG", 0, 0, "xy", 0, 0)`
 
@@ -45,7 +45,7 @@
 
 ### 例
 
-**Friday Night Funkin' と表示されるAlphabetを作成、追加。 (テキストではなくスプライトとして扱うように！)**
+> **Friday Night Funkin' と表示されるAlphabetを作成、追加。 (テキストではなくスプライトとして扱うように！)**
 
 `makeLuaAlphabet("alphabet", "Friday Night Funkin'", 0, 0, true)`
 
@@ -62,7 +62,7 @@
 
 ### 例
 
-**タグが'alphabet'のAlphabetテキストのAlignmentを'center'に設定する。**
+> **タグが'alphabet'のAlphabetテキストのAlignmentを'center'に設定する。**
 
 `setAlphabetAlignment("alphabet", "center")`
 
@@ -77,7 +77,7 @@ AlphabetのScaleを設定します。
 
 ### 例
 
-**タグが'alphabet'のAlphabetテキストのScaleを0.5に設定する。**
+> **タグが'alphabet'のAlphabetテキストのScaleを0.5に設定する。**
 
 `setAlphabetScale("alphabet", 0.5)`
 
@@ -92,7 +92,7 @@ Alphabetの文字列を変更します。
 
 ### 例
 
-**タグが'alphabet'のAlphabetテキストの文字列を'Boyfriend'に設定する。**
+> **タグが'alphabet'のAlphabetテキストの文字列を'Boyfriend'に設定する。**
 
 `setAlphabetString("alphabet", "Boyfriend")`
 
@@ -114,11 +114,11 @@ Stateのパッケージ名を確認するには、**ソースコードを確認�
 
 ### 例
 
-**MainMenuStateに移動する。**
+> **MainMenuStateに移動する。**
 
 `switchState("states.MainMenuState", {})`
 
-**`shouldReset`をtureに設定し、ChartingStateに移動する。**
+> **`shouldReset`をtureに設定し、ChartingStateに移動する。**
 
 `switchState("states.editors.ChartingState", {true})`
 
@@ -126,12 +126,16 @@ Stateのパッケージ名を確認するには、**ソースコードを確認�
 
 ![image](https://github.com/user-attachments/assets/8a808a3b-afa8-4e48-be78-7e9c0aa05ae8)
 
+> **StateMapの'FreeplayState'に登録されているClassのStateに移動する。**
+
+`switchState(getClassFromStateMap("OptionsState")[1], getClassFromStateMap("OptionsState")[2])`
+
 # setClassFromStateMap
 ### setClassFromStateMap(name:String, state:String, ?variables:Array<Dynamic>)
 
 StateMapに登録されているClassを変更します。
 
-`name` - StateMap内で変更する領域。
+`name` - StateMap内で変更する領域名。
 
 `state` - Stateのクラス名。(パッケージ名も必要！)
 
@@ -139,16 +143,29 @@ StateMapに登録されているClassを変更します。
 
 ### 例
 
-**StateMapの'FreeplayState'の領域のClassを名前がAmongFreeplayStateのCustomStateに変更する。**
+> **StateMapの'FreeplayState'の領域のClassを名前がAmongFreeplayStateのCustomStateに変更する。**
 
 ![among_freeplay](https://github.com/user-attachments/assets/536bace3-7161-4ff7-95f8-b2c883e32f5b)
 
 `setClassFromStateMap("FreeplayState", "psychlua.CustomState", {"AmongFreeplayState"})`
 
-これにより、FreeplayStateをロードする時に、名前がAmongFreeplayStateのCustomStateをロードするようになります。
+**これにより、FreeplayStateをロードする時に、名前がAmongFreeplayStateのCustomStateをロードするようになります。**
 
 CustomStateでなくても、上のコードの`"psychlua.CustomState"`の部分を`"states.StoryMenuState"`、`{"AmongFreeplayState"}`の部分を`{}`に変更した場合、MainMenuでFreeplayを選択した時にStoryMenuをロードするというFreeplay大好きくん涙目の状況を作り上げることができます。
 
 ![story_menu](https://github.com/user-attachments/assets/b8a732f9-14ee-40cc-ab07-5dba7b918230)
 
 [このスクリプト](https://pastebin.com/raw/1bQK6zHK)をscripts/states/MainMenuStateに入れる事で、この状況を再現することができます。
+
+# getClassFromStateMap
+### getClassFromStateMap(name:String)
+
+StateMapに登録されているClassを取得します。
+
+`name` - StateMap内で取得する領域名。
+
+### 例
+
+> StateMapの'StoryMenuState'の領域のClass名を取得する。
+
+getClassFromStateMap("StoryMenuState")
