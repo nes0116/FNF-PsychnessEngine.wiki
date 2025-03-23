@@ -101,7 +101,8 @@ Alphabetの文字列を変更します。
 
 現在のStateを変更します。
 
-![](docs/img/package_1.png)
+![](https://github.com/nes0116/FNF-PsychnessEngine/blob/main/docs/img/package_1.png)
+![](https://github.com/nes0116/FNF-PsychnessEngine/blob/main/docs/img/package_2.png)
 
 Stateのパッケージ名を確認するには、ソースコードを確認し、移動したいStateの一行目にある`package`を確認してください。
 
