@@ -223,4 +223,4 @@ Luaで使用できるStatic Variableを取得します。
 
 `name` - Static Variableの名前。
 
-`defaultValue` - Static Variableの初期値。(setStaticVariableを併用しましょう。)
+`defaultValue` - Static Variableの初期値。([setStaticVariable](https://github.com/nes0116/FNF-PsychnessEngine/wiki/Psychness-Lua-Functions#setstaticvariable)と併用しましょう。)
