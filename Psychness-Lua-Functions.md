@@ -229,3 +229,8 @@ Luaで使用できるStatic Variableを取得します。
 > `CustomMainMenu_curItem`を取得する。
 
 `getStaticVariable("CustomMainMenu_curItem")`
+
+> `CustomMainMenu_curItem`の初期値を設定する。(1の場合)
+> **(初期値が既に設定されている場合、この処理は無視されます！)**
+
+`setStaticVariable("CustomMainMenu_curItem", getStaticVariables("CustomMainMenu_curitem", 1))`
