@@ -106,7 +106,7 @@ Alphabetの文字列を変更します。
 
 Stateのパッケージ名を確認するには、**ソースコードを確認し、移動したいStateの一行目にある`package`を確認してください。**
 
-`state` - Stateのクラス名。(パッケージも必要！)
+`state` - Stateのクラス名。(パッケージ名も必要！)
 
 `variables` - Stateを生成する際に使用するVariables。
 
@@ -116,12 +116,37 @@ Stateのパッケージ名を確認するには、**ソースコードを確認�
 
 **MainMenuStateに移動する。**
 
-`switchState("states.MainMenuState")`
+`switchState("states.MainMenuState", {})`
 
 **`shouldReset`をtureに設定し、ChartingStateに移動する。**
+
+`switchState("states.editors.ChartingState", {true})`
 
 ↓ [ChartingState](https://github.com/nes0116/FNF-PsychnessEngine/blob/main/source/states/editors/ChartingState.hx)の203行目
 
 ![image](https://github.com/user-attachments/assets/8a808a3b-afa8-4e48-be78-7e9c0aa05ae8)
 
-`switchState("states.editors.ChartingState", {true})`
+# setClassFromStateMap
+### setClassFromStateMap(name:String, state:String, ?variables:Array<Dynamic>)
+
+StateMapに登録されているClassを変更します。
+
+`name` - StateMap内で変更する領域。
+
+`state` - Stateのクラス名。(パッケージ名も必要！)
+
+`variables` - Stateを生成する際に使用するVariables。
+
+### 例
+
+**StateMapの'FreeplayState'の領域のClassを名前がAmongFreeplayStateのCustomStateに変更する。**
+
+`setClassFromStateMap("FreeplayState", "psychlua.CustomState", {"AmongFreeplayState"})`
+
+これにより、FreeplayStateをロードする時に、名前がAmongFreeplayStateのCustomStateをロードするようになります。
+
+CustomStateでなくても、上のコードの`"psychlua.CustomState"`の部分を`"states.StoryMenuState"`、`{"AmongFreeplayState"}`の部分を`{}`に変更した場合、MainMenuでFreeplayを選択した時にStoryMenuをロードするというFreeplay大好きくん涙目の状況を作り上げることができます。
+
+![story_menu](https://github.com/user-attachments/assets/b8a732f9-14ee-40cc-ab07-5dba7b918230)
+
+[このスクリプト](https://pastebin.com/raw/1bQK6zHK)をscripts/states/MainMenuStateに入れる事で、その状況を再現することができます。
