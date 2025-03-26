@@ -21,3 +21,6 @@ A: Psychness Engineでは、`scripts/states/PlayState/`がPsych Engineの`script
 - states.PlayState
 
 - states.TitleState
+
+### Q: Main MenuのScriptの影響で、Mods Menuが開けなくなってしまいました。
+A: `modsList.txt`を削除しましょう。
