@@ -6,3 +6,18 @@ A: [Click me!](https://github.com/nes0116/FNF-PsychnessEngine/wiki/Psychness-Lua
 
 ### Q: 例となるPortなどはありませんか？
 A: 17_YenのPsychness Engnine Portを作成しました。　[ここ](https://www.mediafire.com/file/qt9b4bv3ffo6lgx/17_Yen.zip/file#)からダウンロードできます。
+
+### Q: 今まで`scripts/`に入れていたScriptはどこに入れればいいのでしょうか？
+A: Psychness Engineでは、`scripts/states/PlayState/`がPsych Engineの`scripts/`と同じ役職を持っています。
+   
+また、Psychness Engineでの`scripts/`内に入っているScriptは、以下のState全てで動作します。
+   
+- psychlua.CustomState
+
+- states.FreeplayState
+
+- states.MainMenuState
+
+- states.PlayState
+
+- states.TitleState
