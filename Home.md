@@ -5,7 +5,7 @@ Welcome to the FNF-PsychnessEngine wiki!
 A: [Click me!](https://github.com/nes0116/FNF-PsychnessEngine/wiki/Psychness-Lua-Functions)
 
 ### Q: 例となるPortなどはありませんか？
-A: Psychness Engnineの機能をたくさん使ったPortなどを公開しました。
+A: Psychness Engineの機能をたくさん使ったPortなどを公開しました。
 
    コードは好きに取ってもらって構いません。
 
