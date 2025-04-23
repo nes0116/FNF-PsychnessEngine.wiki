@@ -9,7 +9,7 @@ A: Psychness Engnineの機能をたくさん使ったPortなどを公開しま�
 
    コードは好きに取ってもらって構いません。
 
-   [17_Yen](https://www.mediafire.com/file/qt9b4bv3ffo6lgx/17_Yen.zip/file#)からダウンロードできます。
+   [17_Yen](https://www.mediafire.com/file/qt9b4bv3ffo6lgx/17_Yen.zip/file#)
 
    [VS Impostor Secrets!](https://www.mediafire.com/file/7jlr1g3jqg93p61/VS+Impostor+Secrets!.zip/file)
 
