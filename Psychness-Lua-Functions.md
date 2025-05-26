@@ -231,3 +231,100 @@ Luaで使用できるStatic Variableを取得します。
 > **(初期値が既に設定されている場合、この処理は無視されます！)**
 
 `setStaticVariable("CustomMainMenu_curItem", getStaticVariables("CustomMainMenu_curitem", 1))`
+
+# mouseOverlaps
+### mouseOverlaps(object:String)
+
+Mouseカーソルが`object`に触れている場合、trueを返す。
+
+`object` - Objectのタグ。
+
+# makeLuaCamera
+### makeLuaCamera(tag:String = null, ?x:Float = 0, y:Float = 0, width:Int = null, height:Int = null, zoom:Float = 1)
+
+Luaで管理できるCameraを作成します。
+
+`tag` - Cameraのタグ。
+`x` - Cameraのx座標。
+`y` - Cameraのy座標。
+`width` - CameraのWidth。
+`height` - CameraのHeight。
+`zoom` - Cameraのズーム値。
+
+### 例
+
+> `タグが'upper'のCameraを作成、追加。`
+
+`makeLuaCamera("upper")`
+
+`addLuaCamera("upper")`
+
+> `タグが'upper'のCameraを作成、camHUDの前に追加。 (states.PlayStateでのみ動作。)`
+
+`makeLuaCamera("upper")`
+
+`setCameraOrder("upper", getCameraOrder("hud") - 1)`
+
+# addLuaCamera
+### addLuaCamera(tag:String = null, defaultDrawTarget:Bool = false)
+
+Luaで管理できるCameraを追加します。
+
+`tag` - Cameraのタグ。
+`defaultDrawTarget` - このCamera(`tag`)をデフォルトとして使用するか。
+
+### 例
+
+> `タグがupperのCameraを作成、追加。 (デフォルトとして使用する。)`
+
+`makeLuaCamera("upper")`
+
+`addLuaCamera("upper", true)`
+
+# getCameraOrder
+### getCameraOrder(tag:String = null)
+
+CameraのOrderを取得します。
+
+`tag` - Cameraのタグ。
+
+### 例
+
+> `camOtherのOtherを取得。 (states.PlayStateでのみ動作。)`
+
+`getCameraOrder("other")`
+
+# setCameraOrder
+### setCameraOrder(tag:String = null, position:Int, defaultDrawTarget:Bool = false)
+
+CameraのOrderを設定します。
+
+`tag` - Cameraのタグ。
+`position` - CameraのOrder。
+`defaultDrawTarget` - このCamera(`tag`)をデフォルトとして使用するか。
+
+### 例
+
+> `タグが'upper'のCameraをcamHUDの前に追加。 (states.PlayStateでのみ動作。)`
+
+`setCameraOrder("upper", getCameraOrder("hud") - 1)`
+
+# loadWeek
+### loadWeek(?name:String = null, ?difficultyNum:Int = -1)
+
+Weekをファイルからロードします。
+
+`name` - ロードするWeekファイルの名前。
+`difficultyNum` - `Difficulty.list`内のIndex。
+
+### 例
+
+> `Difficulty.list`内の2番目(0, 1, 2...と続く。)の難易度でWeek1をロード。(デフォルトは['Easy', 'Normal', 'Hard'])
+
+`loadWeek("week1", 2)`
+
+> 難易度BuckでWeek3をロード。
+
+`setPropertyFromClass("backend.Difficulty", "list", {"Buck"})`
+
+`loadWeek("week3", 0)`
