@@ -259,7 +259,7 @@ Luaで管理できるCameraを作成します。
 
 `addLuaCamera("upper")`
 
-> `タグが'upper'のCameraを作成、camHUDの前に追加。 (states.PlayStateでのみ動作。)`
+> タグが'upper'のCameraを作成、`camHUD`の前に追加。 (`states.PlayState`でのみ動作。)
 
 `makeLuaCamera("upper")`
 
@@ -275,7 +275,7 @@ Luaで管理できるCameraを追加します。
 
 ### 例
 
-> `タグがupperのCameraを作成、追加。 (デフォルトとして使用する。)`
+> タグが'upper'のCameraを作成、追加。 (デフォルトとして使用する。)
 
 `makeLuaCamera("upper")`
 
@@ -290,7 +290,7 @@ CameraのOrderを取得します。
 
 ### 例
 
-> `camOtherのOtherを取得。 (states.PlayStateでのみ動作。)`
+> `camOther`のOrderを取得。 (states.PlayStateでのみ動作。)
 
 `getCameraOrder("other")`
 
@@ -305,7 +305,7 @@ CameraのOrderを設定します。
 
 ### 例
 
-> `タグが'upper'のCameraをcamHUDの前に追加。 (states.PlayStateでのみ動作。)`
+> タグが'upper'のCameraを`camHUD`の前に追加。 (`states.PlayState`でのみ動作。)
 
 `setCameraOrder("upper", getCameraOrder("hud") - 1)`
 
